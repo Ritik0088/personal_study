@@ -1,0 +1,30 @@
+conditonal
+loops
+dicitonary
+
+Teacher:
+1-add student 
+2- view all studenst
+3-check result
+4- exit
+----------------------------------
+password manager program
+uses:
+1- dicitonary
+2-Looops
+3-conditional
+4-module
+5-file handling
+
+website : passsword
+
+random  module
+file read/write
+real world
+-----------
+
+AI resume analyzer:
+resume - python developer.. backend
+
+python, flask , database tidb , openai
+
